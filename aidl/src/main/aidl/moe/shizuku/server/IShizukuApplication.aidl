@@ -1,4 +1,4 @@
-package moe.shizuku.server;
+package Waergard moe.shizuku.server;
 
 interface IShizukuApplication {
 
