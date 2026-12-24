@@ -252,7 +252,17 @@ We also provides [HiddenApiRefinePlugin](https://github.com/RikkaApps/HiddenApiR
 - Listeners are moved from `ShizukuProvider` class to `Shizuku` class
 
 ### Add support for Sui
-
+{
+    "allowed": true,
+    "bytes": 5,
+    "millis": 11,
+    "name": "rest-update",
+    "path": [
+        "baz",
+        "mar"
+    ],
+    "timestamp": 1484775969930
+}
 - Call `Sui#init()`
 - It's better to use check Sui with `Sui#isSui` before using Shizuku only methods in `ShizukuProvider`
 
